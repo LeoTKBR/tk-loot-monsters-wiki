@@ -1,0 +1,834 @@
+{
+  "version": 1,
+  "items": {
+    "Ironworker": {
+      "id": 8025,
+      "canonical_name": "The Ironworker",
+      "ignore": false
+    },
+    "Rusty Armor": {
+      "id": 8894,
+      "canonical_name": "Rusted Armor",
+      "ignore": false
+    },
+    "Book": {
+      "id": 2842,
+      "canonical_name": "Book (Gemmed)",
+      "ignore": false
+    },
+    "Black Skull": {
+      "id": 37335,
+      "canonical_name": "black skull",
+      "ignore": false
+    },
+    "Dead Frog (Item)": {
+      "id": 34237,
+      "canonical_name": "Dead Frog",
+      "ignore": false
+    },
+    "Dead Snake (Item)": {
+      "id": 3998,
+      "canonical_name": "Dead Snake",
+      "ignore": false
+    },
+    "Megasylvan Sapling": {
+      "id": 36811,
+      "canonical_name": "megasylvan sapling",
+      "ignore": false
+    },
+    "Eldritch Crescent Moon Spade": {
+      "id": 50169,
+      "canonical_name": "Eldritch Crescent Moon Spade",
+      "ignore": false
+    },
+    "Gilded Eldritch Crescent Moon Spade": {
+      "id": 50170,
+      "canonical_name": "Gilded Eldritch Crescent Moon Spade",
+      "ignore": false
+    },
+    "Fly Agaric (Item)": {
+      "id": 30321,
+      "canonical_name": "Fly Agaric",
+      "ignore": false
+    },
+    "Amber Kusarigama": {
+      "id": 50239,
+      "canonical_name": "Amber Kusarigama",
+      "ignore": false
+    },
+    "Flower Bouquet": {
+      "id": 649,
+      "canonical_name": "Flower Bouquet",
+      "ignore": false
+    },
+    "Amber": {
+      "id": 32626,
+      "canonical_name": "amber",
+      "ignore": false
+    },
+    "Decorative Plume": {
+      "id": 37605,
+      "canonical_name": "Decorative Plume",
+      "ignore": false
+    },
+    "Insectoid Egg": {
+      "id": 17457,
+      "canonical_name": "Insectoid Egg",
+      "ignore": false
+    },
+    "Carniphila Seed": {
+      "id": 10300,
+      "canonical_name": "carniphila seeds",
+      "ignore": false
+    },
+    "Part of a Jester Doll": {
+      "ignore": true
+    },
+    "Part of a Jester Doll (Left Arm)": {
+      "id": 8781,
+      "canonical_name": "Part of a Jester Doll (Left Arm)",
+      "ignore": false
+    },
+    "Part of a Jester Doll (Right Arm)": {
+      "id": 8782,
+      "canonical_name": "Part of a Jester Doll (Right Arm)",
+      "ignore": false
+    },
+    "Part of a Jester Doll (Left Leg)": {
+      "id": 8783,
+      "canonical_name": "Part of a Jester Doll (Left Leg)",
+      "ignore": false
+    },
+    "Part of a Jester Doll (Right Leg)": {
+      "id": 8784,
+      "canonical_name": "Part of a Jester Doll (Right Leg)",
+      "ignore": false
+    },
+    "Surprise Bag": {
+      "ignore": true
+    },
+    "Surprise Bag (Red)": {
+      "id": 6571,
+      "canonical_name": "Surprise Bag (Red)",
+      "ignore": false
+    },
+    "Surprise Bag (Blue)": {
+      "id": 6570,
+      "canonical_name": "Surprise Bag (Blue)",
+      "ignore": false
+    },
+    "Suspicious Surprise Bag": {
+      "id": 8853,
+      "canonical_name": "Suspicious Surprise Bag",
+      "ignore": false
+    },
+    "Part of a Rune": {
+      "ignore": true
+    },
+    "Part of a Rune (One)": {
+      "id": 24954,
+      "canonical_name": "Part of a Rune (One)",
+      "ignore": false
+    },
+    "Part of a Rune (Two)": {
+      "id": 24955,
+      "canonical_name": "Part of a Rune (Two)",
+      "ignore": false
+    },
+    "Part of a Rune (Three)": {
+      "id": 24956,
+      "canonical_name": "Part of a Rune (Three)",
+      "ignore": false
+    },
+    "Part of a Rune (Four)": {
+      "id": 24957,
+      "canonical_name": "Part of a Rune (Four)",
+      "ignore": false
+    },
+    "Part of a Rune (Five)": {
+      "id": 24958,
+      "canonical_name": "Part of a Rune (Five)",
+      "ignore": false
+    },
+    "Part of a Rune (Six)": {
+      "id": 24959,
+      "canonical_name": "Part of a Rune (Six)",
+      "ignore": false
+    },
+    "Secret Instruction": {
+      "ignore": true
+    },
+    "Secret Instruction (Silver)": {
+      "id": 31435,
+      "canonical_name": "Secret Instruction (Silver)",
+      "ignore": false
+    },
+    "Secret Instruction (Ivory)": {
+      "id": 31434,
+      "canonical_name": "Secret Instruction (Ivory)",
+      "ignore": false
+    },
+    "Secret Instruction (Gryphon)": {
+      "id": 31433,
+      "canonical_name": "Secret Instruction (Gryphon)",
+      "ignore": false
+    },
+    "Secret Instruction (Mirror)": {
+      "id": 31436,
+      "canonical_name": "Secret Instruction (Mirror)",
+      "ignore": false
+    },
+    "Zaoan Monk Robe": {
+      "id": 50259,
+      "canonical_name": "Zaoan Monk Robe",
+      "ignore": false
+    },
+    "Crystal Pedestal": {
+      "ignore": true
+    },
+    "Music Sheet": {
+      "ignore": true
+    },
+    "Watermelon Tourmaline": {
+      "ignore": true
+    }
+  },
+  "monsters": {
+    "_example": {
+      "ignore": false,
+      "replace_all_loot": false,
+      "loot": [
+        {
+          "item": "Gold Coin",
+          "id": 3031,
+          "chance_percent": 85.0,
+          "max_count": 14,
+          "ignore": false
+        }
+      ]
+    },
+    "Piñata Dragon": {
+      "ignore": false,
+      "replace_all_loot": false,
+      "loot": [
+        {
+          "item": "Surprise Bag",
+          "ignore": true
+        },
+        {
+          "item": "Surprise Bag (Red)",
+          "id": 6571,
+          "chance_percent": 54.0,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Surprise Bag (Blue)",
+          "id": 6570,
+          "chance_percent": 54.0,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Suspicious Surprise Bag",
+          "id": 8853,
+          "chance_percent": 54.0,
+          "max_count": 1,
+          "ignore": false
+        }
+      ]
+    },
+    "Lionet (Creature)": {
+      "ignore": false,
+      "replace_all_loot": false,
+      "loot": [
+        {
+          "item": "Surprise Bag",
+          "ignore": true
+        },
+        {
+          "item": "Surprise Bag (Red)",
+          "id": 6571,
+          "chance_percent": 54.0,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Surprise Bag (Blue)",
+          "id": 6570,
+          "chance_percent": 54.0,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Suspicious Surprise Bag",
+          "id": 8853,
+          "chance_percent": 54.0,
+          "max_count": 1,
+          "ignore": false
+        }
+      ]
+    },
+    "Mirade (Creature)": {
+      "ignore": false,
+      "replace_all_loot": false,
+      "loot": [
+        {
+          "item": "Surprise Bag",
+          "ignore": true
+        },
+        {
+          "item": "Surprise Bag (Red)",
+          "id": 6571,
+          "chance_percent": 54.0,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Surprise Bag (Blue)",
+          "id": 6570,
+          "chance_percent": 54.0,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Suspicious Surprise Bag",
+          "id": 8853,
+          "chance_percent": 54.0,
+          "max_count": 1,
+          "ignore": false
+        }
+      ]
+    },
+    "Undead Jester": {
+      "ignore": false,
+      "replace_all_loot": false,
+      "loot": [
+        {
+          "item": "Part of a Jester Doll",
+          "ignore": true
+        },
+        {
+          "item": "Part of a Jester Doll (Left Arm)",
+          "id": 8781,
+          "chance_percent": 3.60,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Jester Doll (Right Arm)",
+          "id": 8782,
+          "chance_percent": 3.60,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Jester Doll (Left Leg)",
+          "id": 8783,
+          "chance_percent": 3.60,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Jester Doll (Right Leg)",
+          "id": 8784,
+          "chance_percent": 3.60,
+          "max_count": 1,
+          "ignore": false
+        }
+      ]
+    },
+    "The Last Lore Keeper": {
+      "ignore": false,
+      "replace_all_loot": false,
+      "loot": [
+        {
+          "item": "Part of a Rune",
+          "ignore": true
+        },
+        {
+          "item": "Part of a Rune (One)",
+          "id": 24954,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Two)",
+          "id": 24955,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Three)",
+          "id": 24956,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Four)",
+          "id": 24957,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Five)",
+          "id": 24958,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Six)",
+          "id": 24959,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        }
+      ]
+    },
+    "The Enraged Thorn Knight": {
+      "ignore": false,
+      "replace_all_loot": false,
+      "loot": [
+        {
+          "item": "Part of a Rune",
+          "ignore": true
+        },
+        {
+          "item": "Part of a Rune (One)",
+          "id": 24954,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Two)",
+          "id": 24955,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Three)",
+          "id": 24956,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Four)",
+          "id": 24957,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Five)",
+          "id": 24958,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Six)",
+          "id": 24959,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        }
+      ]
+    },
+    "Soul of Dragonking Zyrtarch": {
+      "ignore": false,
+      "replace_all_loot": false,
+      "loot": [
+        {
+          "item": "Part of a Rune",
+          "ignore": true
+        },
+        {
+          "item": "Part of a Rune (One)",
+          "id": 24954,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Two)",
+          "id": 24955,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Three)",
+          "id": 24956,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Four)",
+          "id": 24957,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Five)",
+          "id": 24958,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Six)",
+          "id": 24959,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        }
+      ]
+    },
+    "The Blazing Time Guardian": {
+      "ignore": false,
+      "replace_all_loot": false,
+      "loot": [
+        {
+          "item": "Part of a Rune",
+          "ignore": true
+        },
+        {
+          "item": "Part of a Rune (One)",
+          "id": 24954,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Two)",
+          "id": 24955,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Three)",
+          "id": 24956,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Four)",
+          "id": 24957,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Five)",
+          "id": 24958,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Six)",
+          "id": 24959,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        }
+      ]
+    },
+    "The Time Guardian": {
+      "ignore": false,
+      "replace_all_loot": false,
+      "loot": [
+        {
+          "item": "Part of a Rune",
+          "ignore": true
+        },
+        {
+          "item": "Part of a Rune (One)",
+          "id": 24954,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Two)",
+          "id": 24955,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Three)",
+          "id": 24956,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Four)",
+          "id": 24957,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Five)",
+          "id": 24958,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Six)",
+          "id": 24959,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        }
+      ]
+    },
+    "Lady Tenebris": {
+      "ignore": false,
+      "replace_all_loot": false,
+      "loot": [
+        {
+          "item": "Part of a Rune",
+          "ignore": true
+        },
+        {
+          "item": "Part of a Rune (One)",
+          "id": 24954,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Two)",
+          "id": 24955,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Three)",
+          "id": 24956,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Four)",
+          "id": 24957,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Five)",
+          "id": 24958,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Six)",
+          "id": 24959,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        }
+      ]
+    },
+    "Melting Frozen Horror": {
+      "ignore": false,
+      "replace_all_loot": false,
+      "loot": [
+        {
+          "item": "Part of a Rune",
+          "ignore": true
+        },
+        {
+          "item": "Part of a Rune (One)",
+          "id": 24954,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Two)",
+          "id": 24955,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Three)",
+          "id": 24956,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Four)",
+          "id": 24957,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Five)",
+          "id": 24958,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Six)",
+          "id": 24959,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        }
+      ]
+    },
+    "Lloyd": {
+      "ignore": false,
+      "replace_all_loot": false,
+      "loot": [
+        {
+          "item": "Part of a Rune",
+          "ignore": true
+        },
+        {
+          "item": "Part of a Rune (One)",
+          "id": 24954,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Two)",
+          "id": 24955,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Three)",
+          "id": 24956,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Four)",
+          "id": 24957,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Five)",
+          "id": 24958,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Part of a Rune (Six)",
+          "id": 24959,
+          "chance_percent": 3.70,
+          "max_count": 1,
+          "ignore": false
+        }
+      ]
+    },
+    "Burning Gladiator": {
+      "ignore": false,
+      "replace_all_loot": false,
+      "loot": [
+        {
+          "item": "Secret Instruction",
+          "ignore": true
+        },
+        {
+          "item": "Secret Instruction (Silver)",
+          "id": 31435,
+          "chance_percent": 7.60,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Secret Instruction (Ivory)",
+          "id": 31434,
+          "chance_percent": 7.60,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Secret Instruction (Gryphon)",
+          "id": 31433,
+          "chance_percent": 7.60,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Secret Instruction (Mirror)",
+          "id": 31436,
+          "chance_percent": 7.60,
+          "max_count": 1,
+          "ignore": false
+        }
+      ]
+    },
+    "Priestess of the Wild Sun": {
+      "ignore": false,
+      "replace_all_loot": false,
+      "loot": [
+        {
+          "item": "Secret Instruction",
+          "ignore": true
+        },
+        {
+          "item": "Secret Instruction (Silver)",
+          "id": 31435,
+          "chance_percent": 7.60,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Secret Instruction (Ivory)",
+          "id": 31434,
+          "chance_percent": 7.60,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Secret Instruction (Gryphon)",
+          "id": 31433,
+          "chance_percent": 7.60,
+          "max_count": 1,
+          "ignore": false
+        },
+        {
+          "item": "Secret Instruction (Mirror)",
+          "id": 31436,
+          "chance_percent": 7.60,
+          "max_count": 1,
+          "ignore": false
+        }
+      ]
+    }
+  }
+}
